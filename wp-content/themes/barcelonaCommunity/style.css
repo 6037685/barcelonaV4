@@ -695,3 +695,10 @@ a.bbp-topic-permalink:hover {
         display: none;
     }
 }
+
+    #bbpress-forums fieldset.bbp-form { border: 1px solid #ddd; padding: 20px; border-radius: 8px; background: #fafafa; }
+    .bbp-submit-wrapper { margin-top: 15px; text-align: right; }
+    #bbpress-forums button.submit { background: #a50044 !important; border: none !important; color: #fff !important; padding: 12px 25px !important; border-radius: 4px !important; cursor: pointer; font-weight: bold; }
+    /* Style voor de lijst op de homepagina */
+    li.bbp-header, li.bbp-footer { background: #004d98 !important; color: #fff !important; text-transform: uppercase; font-size: 12px; }
+    li.bbp-body ul.topic { padding: 15px !important; border-bottom: 1px solid #eee; }
